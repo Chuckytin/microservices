@@ -1,6 +1,6 @@
 # Microservices Project - Sistema de E-commerce
 
-Proyecto de aprendizaje de microservicios con Spring Boot 4.0.6 y Java 21.
+Proyecto de aprendizaje con microservicios en Spring Boot 4.0.6 y Java 21.
 
 ## Tecnologías
 
@@ -11,6 +11,7 @@ Proyecto de aprendizaje de microservicios con Spring Boot 4.0.6 y Java 21.
 - MongoDB (Product)
 - Resilience4j (Circuit Breaker + Retry)
 - Keycloak (Autenticación)
+- Flyway (Migraciones de base de datos)
 - Docker
 
 ## Microservicios
@@ -41,5 +42,21 @@ Proyecto de aprendizaje de microservicios con Spring Boot 4.0.6 y Java 21.
 
 ## Ejecución con Docker
 
+Cada servicio tiene su propio docker-compose:
+
 ```bash
+# Inventory Service
+cd inventory-service
+docker-compose up -d
+
+# Order Service
+cd order-service
+docker-compose up -d
+
+# Product Service
+cd product-service
+docker-compose up -d
+
+# API Gateway (Keycloak)
+cd api-gateway
 docker-compose up -d
