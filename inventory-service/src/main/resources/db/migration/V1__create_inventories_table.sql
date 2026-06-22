@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS t_inventories (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    sku_code VARCHAR(100) NOT NULL,
+    quantity INT NOT NULL
+);

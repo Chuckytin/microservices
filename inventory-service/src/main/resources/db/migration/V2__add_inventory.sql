@@ -1,0 +1,6 @@
+INSERT INTO t_inventories (sku_code, quantity) VALUES
+('IPHONE-16-PRO', 100),
+('SAMSUNG-S25-ULTRA', 100),
+('PIXEL-10-PRO', 100),
+('XIAOMI-15-ULTRA', 100),
+('ONEPLUS-13-PRO', 100);

@@ -1,0 +1,11 @@
+services:
+  inventory-service-db:
+    image: mysql:8.4
+    container_name: inventory-service-mysql-db
+    ports:
+      - "3307:3306"
+    env_file:
+      - .env
+    volumes:
+      - ./mysql-data:/var/lib/mysql
+      - ./docker/mysql/init.sql:/docker-entrypoint-initdb.d/init.sql
